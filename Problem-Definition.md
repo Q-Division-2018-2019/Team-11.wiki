@@ -20,7 +20,7 @@ Shop owners
 |3.|Do you want your machine to be movable or to be fixed at a place?|It must be portable.|(O)|
 |4.|How many resistors you wish to sort per minute?|10|(C)                 
 |5.|Whether it should run on battery backup or on current supply?|Ac supply.|(F)          
-|6.|Do you want it to run automatically or manually?||Automatically|(O)               
+|6.|Do you want it to run automatically or manually?|Automatically|(O)               
 |7.|Is the machine user friendly| Yes| (F)
 |8.|Do you want your machine to display resistance of resistor after sorting?|Yes|(F)
 |9.|Are you expecting machine to be any specifically coloured?|Yes|(O)
