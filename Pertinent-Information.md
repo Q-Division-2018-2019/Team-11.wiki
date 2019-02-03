@@ -91,6 +91,10 @@ Color sorters are mostly used in sorting grain (agricultural products). The rice
 
 ![fig.1](https://user-images.githubusercontent.com/46898482/52174589-28999700-27bc-11e9-97a4-b87edf72481d.png)
 
+                       "Fig.1 Prototype Model"
+
+
+
                              
 
 
