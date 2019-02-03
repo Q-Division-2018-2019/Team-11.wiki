@@ -46,11 +46,11 @@ Step 1:Prepare a list of design objectives
 
 |Sl.no| Objectives|
 |-----|-----------|
-|01|Portable
-|02|Compact
-|03|Attractive
-|04|Run fast
-|05|Automatic
+|01|It should be Portable
+|02|It should be Compact
+|03|It should be Attractive
+|04|It should be Run fast
+|05|It should be Automatic
 
 ### 1.2 Prioritize the identified design objectives
 
