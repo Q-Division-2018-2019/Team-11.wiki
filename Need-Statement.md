@@ -1,0 +1,1 @@
+        There is a need of efficient sorting machines in commercial and industrial sectors. It gains very high demand in manufacturing and industrial sectors where filtering takes important role in producing quality based products by sorting them.
