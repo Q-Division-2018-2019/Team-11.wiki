@@ -132,6 +132,8 @@ The manual method of counting the coins does not have any recording device for f
 
 
        “Fig.1 coin sorting machine”
+![fig3](https://user-images.githubusercontent.com/46898482/52174615-87f7a700-27bc-11e9-95b9-57213c64cc28.jpg)
+                   "Fig.3 coin sorting model"
 
 |SL. No | COMPONANTS USED | MECHANISMS	| LINKS |
 |-------|-----------------|-------------|-------|
