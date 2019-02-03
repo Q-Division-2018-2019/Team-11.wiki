@@ -65,9 +65,9 @@ Step 1:Prepare a list of design objectives
 |-----------|--------|--------|-----------|-----------|--------|
 |Portable |****|0|1|1|1
 |Compact|1|****|1|1|1
-|Attractive |0|0|****|1|0
-|Automatic|0|0|0|****|0
-|Run fast||0|0|1|1|****
+|Attractive |0|0|****|0|0
+|Automatic|0|0|1|****|0
+|Run fast|0|0|1|1|****
 
 ### Rank the objectives in order of decreasing value of importance and the list is :
 
@@ -77,9 +77,9 @@ Step 1:Prepare a list of design objectives
 
 3. Run fast
 
-4. Attractive
+4. Automatic
 
-5. Automatic
+5. Attractive
 
 _Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows_
 
