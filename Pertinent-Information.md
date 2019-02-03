@@ -112,7 +112,7 @@ Table 1: Information collected by various sources
 |3|Arduino|Programing
 |b |Mechanical| | |
 |1|Wooden plank	|Supporting structure|https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
-||||https://www.youtube.com/watch?v=pEQDG7iNwKY&feature=youtu.be
+|2|Plastic cups |To store gems|https://www.youtube.com/watch?v=pEQDG7iNwKY&feature=youtu.be
 
 
 
