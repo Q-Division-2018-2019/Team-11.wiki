@@ -14,6 +14,7 @@ This process can be carried out with considering different fundamentals like col
 	Various sorting techniques are used in achieving different desires in different industrial and commercial sectors, some of them are as follows:
 [1] Resistor sorting robot:
             It is a device which sorts different types of resistors on their amount of resistance offered for the conduction of electricity.
+hi
 
 
 
