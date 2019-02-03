@@ -16,6 +16,9 @@ This process can be carried out with considering different fundamentals like col
 
 Various sorting techniques are used in achieving different desires in different industrial and commercial sectors, some of them are as follows:
 
+***
+
+
 ### [1] Resistor sorting robot:
 
 It is a device which sorts different types of resistors on their amount of resistance offered for the conduction of electricity.
@@ -41,9 +44,31 @@ This sorting machine sorts the resisters by reading potential drop across it.
   Website:
 https://www.google.com/search?rlz=1C1CHBD_enIN833IN833&ei=SHxUXNTXOI2oyAPKt5zQBQ&q=resister+sorting+devices+protype+and+its+components&oq=resister+sorting+devices+protype+and+its+components&gs_l=psy-ab.3...0.0..186418...0.0..0.0.0.......0......gws-wiz.ftN0sS-Txb0 
 
+***
+
+***
+
+
 ### [2] Marble sorting robot:
 
 It is a device which sorts different color of marbles by sensing its color nature as it passes through the sensor.
+
+![fig.2](https://user-images.githubusercontent.com/46948794/52174292-c6d72e00-27b7-11e9-8938-d0d7dccbbe35.jpg)
+
+                                                  “Fig.1 marble sorter”
+|SL. No | COMPONANTS USED | MECHANISMS	| LINKS |
+|-------|-----------------|-------------|-------|
+| |Electrical   | 
+|1.|1 USB Power Supply |To run the system.|https://www.instructables.com/id/Magical-Marble-Sorting-Machine/
+|2.|3 Wires |To connect the electrical components.|https://www.instructables.com/id/Magical-Marble-Sorting-Machine/
+|3.|Sensor |Sense the color of marble.|https://www.instructables.com/id/Magical-Marble-Sorting-Machine/
+| |Mechanical| | |
+|1.|White cardboard |To set the system.|https://www.instructables.com/id/Magical-Marble-Sorting-Machine/
+|2.|Glue |Joins the materials.|https://www.instructables.com/id/Magical-Marble-Sorting-Machine/
+|3.|Paint (yellow,green,blue,red,purple,black)|Make the machine attractive.|https://www.instructables.com/id/Magical-Marble-Sorting-Machine/
+
+
+
 
 
 
