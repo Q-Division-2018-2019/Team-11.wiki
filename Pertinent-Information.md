@@ -109,7 +109,7 @@ Table 1: Information collected by various sources
 | a|Electrical   | ||
 |1| Color sensor (TCS3200) |Sensing mechanism |https://howtomechatronics.com/projects/arduino-color-sorter-project/
 |2|Servo motor|Oscillating mechanism |https://en.wikipedia.org/wiki/Colour_sorter
-|3|Arduino|Programing
+|3|Arduino|Programing and controlling|https://www.arduino.cc/en/Guide/HomePage
 |b |Mechanical| | |
 |1|Wooden plank	|Supporting structure|https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
 |2|Plastic cups |To store gems|https://www.youtube.com/watch?v=pEQDG7iNwKY&feature=youtu.be
