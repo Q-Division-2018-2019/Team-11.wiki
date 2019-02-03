@@ -86,7 +86,7 @@ For sorting object in industry optical sorting is very much convenient. Color an
 
 ![fig.3](https://user-images.githubusercontent.com/46948794/52174303-db1b2b00-27b7-11e9-99f5-545f5aaf6d7f.png)
 
-                                              “ Fig.1 Block diagram of color sorter”
+                                                     “ Fig.1 Block diagram of color sorter”
 
 ### Color Sorting bot 2:
 
@@ -100,7 +100,7 @@ Color sorters are mostly used in sorting grain (agricultural products). The rice
 
 ![fig.2](https://user-images.githubusercontent.com/46898482/52174597-4a931980-27bc-11e9-94d7-fa82921f2ab3.png)
 
-                                                 "Fig.2 Circuit Diagram"
+                                                     "Fig.2 Circuit Diagram"
 
 Table 1: Information collected by various sources
 
@@ -128,12 +128,14 @@ The manual method of counting the coins does not have any recording device for f
                                         “Fig.1 simple model of coin sorter”
 
 	
-![fig.2](https://user-images.githubusercontent.com/46934526/52176935-2ba67e80-27e0-11e9-84c9-961085670b6d.jpg)
+![fig.2](https://user-images.githubusercontent.com/46934526/52177119-775a2780-27e2-11e9-877d-b53f8d49b5a9.jpg)
+            
 
+       “Fig.2 coin sorting machine-1”
 
-       “Fig.1 coin sorting machine”
 ![fig3](https://user-images.githubusercontent.com/46898482/52174615-87f7a700-27bc-11e9-95b9-57213c64cc28.jpg)
-                   "Fig.3 coin sorting model"
+
+                                               "Fig.3 coin sorting machine-2"
 
 |SL. No | COMPONANTS USED | MECHANISMS	| LINKS |
 |-------|-----------------|-------------|-------|
