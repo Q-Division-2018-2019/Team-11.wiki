@@ -31,11 +31,11 @@ Table 1 Information collected by various sources.
 
 |SL. No | COMPONANTS USED | MECHANISMS	| LINKS |
 |-------|-----------------|-------------|-------|
-| 	|Electrical      | | |
+| a	|Electrical      | | |
 | 1.|Stepper motor|Rotate the disk at particular angles.|https://www.youtube.com/watch?v=EJt0h4ltVm0
 | 2.|Drivers|Drive the motors.|https://www.youtube.com/watch?v=EJt0h4ltVm0
 | 3.|Battery|Runs the system.|https://www.youtube.com/watch?v=EJt0h4ltVm0
-| |Mechanical| | |
+|b |Mechanical| | |
 |1.|Fiber disks|Holds the containers which collets the resister.|https://www.youtube.com/watch?v=EJt0h4ltVm0
  | 2.|Conductors|Provides a close path for conduction.|https://www.youtube.com/watch?v=EJt0h4ltVm0
 
@@ -59,11 +59,11 @@ It is a device which sorts different color of marbles by sensing its color natur
                                                   “Fig.1 marble sorter”
 |SL. No | COMPONANTS USED | MECHANISMS	| LINKS |
 |-------|-----------------|-------------|-------|
-| |Electrical   | 
+| a|Electrical   | 
 |1.|1 USB Power Supply |To run the system.|https://www.instructables.com/id/Magical-Marble-Sorting-Machine/
 |2.|3 Wires |To connect the electrical components.|https://www.instructables.com/id/Magical-Marble-Sorting-Machine/
 |3.|Sensor |Sense the color of marble.|https://www.instructables.com/id/Magical-Marble-Sorting-Machine/
-| |Mechanical| | |
+| b|Mechanical| | |
 |1.|White cardboard |To set the system.|https://www.instructables.com/id/Magical-Marble-Sorting-Machine/
 |2.|Glue |Joins the materials.|https://www.instructables.com/id/Magical-Marble-Sorting-Machine/
 |3.|Paint (yellow,green,blue,red,purple,black)|Make the machine attractive.|https://www.instructables.com/id/Magical-Marble-Sorting-Machine/
@@ -74,6 +74,11 @@ It is a device which sorts different color of marbles by sensing its color natur
 Websites:
 
 https://www.youtube.com/watch?time_continue=46&v=Su7XWpVl-pI
+
+***
+
+***
+
 
 ### [3] Color sorting 1:
 
@@ -92,6 +97,35 @@ Color sorters are mostly used in sorting grain (agricultural products). The rice
 ![fig.1](https://user-images.githubusercontent.com/46898482/52174589-28999700-27bc-11e9-97a4-b87edf72481d.png)
 
                        "Fig.1 Prototype Model"
+
+![fig.2](https://user-images.githubusercontent.com/46898482/52174597-4a931980-27bc-11e9-94d7-fa82921f2ab3.png)
+
+                                                 "Fig.2 Circuit Diagram"
+
+Table 1: Information collected by various sources
+
+|SL. No | COMPONANTS USED | MECHANISMS	| LINKS |
+|-------|-----------------|-------------|-------|
+| a|Electrical   | ||
+|1| Color sensor (TCS3200) |Sensing mechanism |https://howtomechatronics.com/projects/arduino-color-sorter-project/
+|2|Servo motor|Oscillating mechanism |https://en.wikipedia.org/wiki/Colour_sorter
+|3|Arduino|Programing
+|b |Mechanical| | |
+|1|Wooden plank	||https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
+||||https://www.youtube.com/watch?v=pEQDG7iNwKY&feature=youtu.be
+
+
+
+***
+
+
+***
+### [4]COIN SORTING
+The manual method of counting the coins does not have any recording device for future usage. This is not only happening in temples but also in banks which deals with more number of coins and currency every day. Today in our country, there is a need for automation in every field. As well as this time taking process will also need automation. Automation with flexibility provides a good result. This will provide a solution for the process. Automation provides efficiency and accuracy. It does not need any human intervention. Coins and currencies are separated at the time of insertion of donation itself. Thereby it is reducing the time for separation of coins and currency manually. With the help of a blower, it separates the currencies which are inserted into the donation boxes. Then coins are sorted according to their diameter. 
+
+
+
+	
 
 
 
