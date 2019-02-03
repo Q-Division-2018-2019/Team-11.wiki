@@ -128,10 +128,22 @@ The manual method of counting the coins does not have any recording device for f
                                         “Fig.1 simple model of coin sorter”
 
 	
+![fig.2](https://user-images.githubusercontent.com/46934526/52176935-2ba67e80-27e0-11e9-84c9-961085670b6d.jpg)
 
 
+       “Fig.1 coin sorting machine”
 
-                             
+|SL. No | COMPONANTS USED | MECHANISMS	| LINKS |
+|-------|-----------------|-------------|-------|
+| a|Electrical   | ||	
+|1|Dc motor |Rotation |https://en.wikipedia.org/wiki/Currency-counting_machine#Coin_sorter
+|2|9V Battery |Power supply |https://www.instructables.com/id/Self-sorting-Wooden-Coin-Bank/
+|3|Switch|Controlling	
+|b|Mechanical component		
+|1|Cardboard|Supporting structures |https://www.youtube.com/watch?v=B4b35HEk0uk
+|2|Scissors|Cutting|https://www.youtube.com/watch?v=eubbUks_qKk
+
+
 
 
 
