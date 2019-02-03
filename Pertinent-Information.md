@@ -111,7 +111,7 @@ Table 1: Information collected by various sources
 |2|Servo motor|Oscillating mechanism |https://en.wikipedia.org/wiki/Colour_sorter
 |3|Arduino|Programing
 |b |Mechanical| | |
-|1|Wooden plank	||https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
+|1|Wooden plank	|Supporting structure|https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
 ||||https://www.youtube.com/watch?v=pEQDG7iNwKY&feature=youtu.be
 
 
