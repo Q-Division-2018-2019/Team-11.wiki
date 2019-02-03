@@ -123,7 +123,9 @@ Table 1: Information collected by various sources
 ### [4]COIN SORTING
 The manual method of counting the coins does not have any recording device for future usage. This is not only happening in temples but also in banks which deals with more number of coins and currency every day. Today in our country, there is a need for automation in every field. As well as this time taking process will also need automation. Automation with flexibility provides a good result. This will provide a solution for the process. Automation provides efficiency and accuracy. It does not need any human intervention. Coins and currencies are separated at the time of insertion of donation itself. Thereby it is reducing the time for separation of coins and currency manually. With the help of a blower, it separates the currencies which are inserted into the donation boxes. Then coins are sorted according to their diameter. 
 
+![fig.1](https://user-images.githubusercontent.com/46934526/52176948-47aa2000-27e0-11e9-956c-21cac5d3dcd4.jpg)
 
+                                        “Fig.1 simple model of coin sorter”
 
 	
 
