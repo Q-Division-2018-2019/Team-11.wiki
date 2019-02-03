@@ -88,6 +88,8 @@ These are the machines used on production lines in bulk food processing and othe
 
 Color sorters are mostly used in sorting grain (agricultural products). The rice sorting industry is the first big market, the rice sorting technology is according to the color differences of rice (husked paddy) materials, using a high-resolution CCD optical sensor to separate different stones, black rice, etc. It is the final step after polishing rice with a rice polisher.
 
+![fig.1](https://user-images.githubusercontent.com/46898482/52174589-28999700-27bc-11e9-97a4-b87edf72481d.png)
+
                              
 
 
