@@ -25,7 +25,7 @@ It is a device which sorts different types of resistors on their amount of resis
 
 ![fig 1](https://user-images.githubusercontent.com/46948794/52174287-aad38c80-27b7-11e9-89b5-2bd81d3d3161.png)
 
-                                           “ Fig.1 Block diagram of color sorter”
+                                           “ Fig.1 Resistor sorter”
 
 Table 1 Information collected by various sources.
 
