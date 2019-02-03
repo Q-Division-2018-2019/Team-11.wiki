@@ -1,17 +1,19 @@
 ### 1.Designers: 
 
-Rajat R Patige
+1.Rajat R Patige
 
-Siddarudh G Keroor 
+2.Siddarudh G Keroor 
 
-Ramesh Y Naikar
+3.Ramesh Y Naikar
 
-Satish K Rathod
+4.Satish K Rathod
 ### 2.	Clients: 
 
 Shop owners
 
 ### 3.	Users: 
+
+Adults
 
 |Sl.no|Questions such as| Answers| This question helps the designer to identify|
 |-----|-----------------|--------|---------------------------------------------|
