@@ -9,7 +9,10 @@
 4.Satish K Rathod
 ### 2.	Clients: 
 
-Shop owners
+Preethi Baligar
+
+Vinay Talageri
+
 
 ### 3.	Users: 
 
