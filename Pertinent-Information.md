@@ -84,7 +84,7 @@ For sorting object in industry optical sorting is very much convenient. Color an
 
 Color Sorting bot 2:
 
-              These are the machines used on production lines in bulk food processing and other industries. They separate items by their colours, detecting the colours of things that pass before them, and using mechanical or pneumatic ejection devices to divert items whose colours do not fall within the acceptable range or which are desired to form a separate group from the rest.
+These are the machines used on production lines in bulk food processing and other industries. They separate items by their colours, detecting the colours of things that pass before them, and using mechanical or pneumatic ejection devices to divert items whose colours do not fall within the acceptable range or which are desired to form a separate group from the rest.
 
 Color sorters are mostly used in sorting grain (agricultural products). The rice sorting industry is the first big market, the rice sorting technology is according to the color differences of rice (husked paddy) materials, using a high-resolution CCD optical sensor to separate different stones, black rice, etc. It is the final step after polishing rice with a rice polisher.
 
