@@ -8,13 +8,13 @@ Sorting is any  process  of  arranging  items  in  some sequence  and/or in  dif
 1. ordering : arranging items in a sequence ordered by some criterion. 
 2. categorizing : grouping items with similar properties.
 
-It is to put a number of things in an order or to separate them into groups.
+Sorting is to put a number of things in an order or to separate them into groups.
 
 for example:
 Paper, plastic, and cans are sorted for recycling. 
 This process can be carried out with considering different fundamentals like color, shape, size and with various physical and chemical nature of the objects.
 
-Various sorting techniques are used in achieving different desires in different industrial and commercial sectors, some of them are as follows:
+_Various sorting techniques are used in achieving different desires in different industrial and commercial sectors, some of them are as follows:_
 
 ***
 
@@ -53,6 +53,7 @@ https://www.google.com/search?rlz=1C1CHBD_enIN833IN833&ei=SHxUXNTXOI2oyAPKt5zQBQ
 
 It is a device which sorts different color of marbles by sensing its color nature as it passes through the sensor.
 
+
 ![fig.2](https://user-images.githubusercontent.com/46948794/52174292-c6d72e00-27b7-11e9-8938-d0d7dccbbe35.jpg)
 
                                                   “Fig.1 marble sorter”
@@ -74,7 +75,7 @@ Websites:
 
 https://www.youtube.com/watch?time_continue=46&v=Su7XWpVl-pI
 
-[3] Color sorting 1:
+### [3] Color sorting 1:
 
 For sorting object in industry optical sorting is very much convenient. Color and size are the most important features for accurate classification and sorting of product which can be done by using some optical sensors or analyzing their pictures. The color sorting machine is mainly a device that can sense the different color of the object and assert them into different belt conveyor. When object moves from one place to another with the rotation of conveyor belt, sensors as the input devices will send signal to micro controller where micro controller as the controller will give command to the actuator to do action. The final result was quite satisfactory. The color detecting sensors worked well and it was able to detect red or green object quite nicely and change the direction of servo on right and left side to sort the object in proper place. The belt moved from starting point to the end point through the roller without conflicting with the walls. The system performed well as programmed and detects the object according to their color.
 
@@ -82,7 +83,7 @@ For sorting object in industry optical sorting is very much convenient. Color an
 
                                               “ Fig.1 Block diagram of color sorter”
 
-Color Sorting bot 2:
+### Color Sorting bot 2:
 
 These are the machines used on production lines in bulk food processing and other industries. They separate items by their colours, detecting the colours of things that pass before them, and using mechanical or pneumatic ejection devices to divert items whose colours do not fall within the acceptable range or which are desired to form a separate group from the rest.
 
