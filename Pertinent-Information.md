@@ -19,7 +19,7 @@ _Various sorting techniques are used in achieving different desires in different
 ***
 
 
-### [1] Resistor sorting robot:
+### [1] Resistor sorting bot:
 
 It is a device which sorts different types of resistors on their amount of resistance offered for the conduction of electricity.
 
@@ -49,7 +49,7 @@ https://www.google.com/search?rlz=1C1CHBD_enIN833IN833&ei=SHxUXNTXOI2oyAPKt5zQBQ
 ***
 
 
-### [2] Marble sorting robot:
+### [2] Marble sorting bot:
 
 It is a device which sorts different color of marbles by sensing its color nature as it passes through the sensor.
 
@@ -80,7 +80,7 @@ https://www.youtube.com/watch?time_continue=46&v=Su7XWpVl-pI
 ***
 
 
-### [3] Color sorting 1:
+### [3] Color sorting bot 1:
 
 For sorting object in industry optical sorting is very much convenient. Color and size are the most important features for accurate classification and sorting of product which can be done by using some optical sensors or analyzing their pictures. The color sorting machine is mainly a device that can sense the different color of the object and assert them into different belt conveyor. When object moves from one place to another with the rotation of conveyor belt, sensors as the input devices will send signal to micro controller where micro controller as the controller will give command to the actuator to do action. The final result was quite satisfactory. The color detecting sensors worked well and it was able to detect red or green object quite nicely and change the direction of servo on right and left side to sort the object in proper place. The belt moved from starting point to the end point through the roller without conflicting with the walls. The system performed well as programmed and detects the object according to their color.
 
@@ -120,7 +120,7 @@ Table 1: Information collected by various sources
 
 
 ***
-### [4]COIN SORTING
+### [4]Coin sorting bot
 The manual method of counting the coins does not have any recording device for future usage. This is not only happening in temples but also in banks which deals with more number of coins and currency every day. Today in our country, there is a need for automation in every field. As well as this time taking process will also need automation. Automation with flexibility provides a good result. This will provide a solution for the process. Automation provides efficiency and accuracy. It does not need any human intervention. Coins and currencies are separated at the time of insertion of donation itself. Thereby it is reducing the time for separation of coins and currency manually. With the help of a blower, it separates the currencies which are inserted into the donation boxes. Then coins are sorted according to their diameter. 
 
 ![fig.1](https://user-images.githubusercontent.com/46934526/52176948-47aa2000-27e0-11e9-956c-21cac5d3dcd4.jpg)
@@ -131,11 +131,11 @@ The manual method of counting the coins does not have any recording device for f
 ![fig.2](https://user-images.githubusercontent.com/46934526/52177119-775a2780-27e2-11e9-877d-b53f8d49b5a9.jpg)
             
 
-       “Fig.2 coin sorting machine-1”
+       “Fig.2 coin sorting machine”
 
 ![fig3](https://user-images.githubusercontent.com/46898482/52174615-87f7a700-27bc-11e9-95b9-57213c64cc28.jpg)
 
-                                               "Fig.3 coin sorting machine-2"
+                                               "Fig.3 coin sorting bot"
 
 |SL. No | COMPONANTS USED | MECHANISMS	| LINKS |
 |-------|-----------------|-------------|-------|
