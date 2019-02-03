@@ -69,7 +69,7 @@ It is a device which sorts different color of marbles by sensing its color natur
 
 ![fig.2](https://user-images.githubusercontent.com/46948794/52174296-ce96d280-27b7-11e9-90ae-a64e1714ecbd.jpg)
 
-                                       “Fig.2 color sensor connected with arduino”    
+                            “Fig.2 color sensor connected with arduino”    
 Websites:
 
 https://www.youtube.com/watch?time_continue=46&v=Su7XWpVl-pI
@@ -78,8 +78,15 @@ https://www.youtube.com/watch?time_continue=46&v=Su7XWpVl-pI
 
 For sorting object in industry optical sorting is very much convenient. Color and size are the most important features for accurate classification and sorting of product which can be done by using some optical sensors or analyzing their pictures. The color sorting machine is mainly a device that can sense the different color of the object and assert them into different belt conveyor. When object moves from one place to another with the rotation of conveyor belt, sensors as the input devices will send signal to micro controller where micro controller as the controller will give command to the actuator to do action. The final result was quite satisfactory. The color detecting sensors worked well and it was able to detect red or green object quite nicely and change the direction of servo on right and left side to sort the object in proper place. The belt moved from starting point to the end point through the roller without conflicting with the walls. The system performed well as programmed and detects the object according to their color.
 
+![fig.3](https://user-images.githubusercontent.com/46948794/52174303-db1b2b00-27b7-11e9-99f5-545f5aaf6d7f.png)
 
+                                              “ Fig.1 Block diagram of color sorter”
 
+Color Sorting bot 2:
+
+              These are the machines used on production lines in bulk food processing and other industries. They separate items by their colours, detecting the colours of things that pass before them, and using mechanical or pneumatic ejection devices to divert items whose colours do not fall within the acceptable range or which are desired to form a separate group from the rest.
+
+Color sorters are mostly used in sorting grain (agricultural products). The rice sorting industry is the first big market, the rice sorting technology is according to the color differences of rice (husked paddy) materials, using a high-resolution CCD optical sensor to separate different stones, black rice, etc. It is the final step after polishing rice with a rice polisher.
 
                              
 
