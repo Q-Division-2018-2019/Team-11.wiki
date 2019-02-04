@@ -154,7 +154,6 @@ The manual method of counting the coins does not have any recording device for f
 |1|Cardboard|Supporting structures |https://www.youtube.com/watch?v=B4b35HEk0uk
 |2|Scissors|Cutting|https://www.youtube.com/watch?v=eubbUks_qKk
 
-
 ### _Reference links:_
 
 https://www.youtube.com/watch?v=EJt0h4ltVm0https://www.youtube.com/watch?v=EJt0h4ltVm0
