@@ -155,6 +155,7 @@ The manual method of counting the coins does not have any recording device for f
 |2|Scissors|Cutting|https://www.youtube.com/watch?v=eubbUks_qKk
 
 
+Reference links:
 
 
 
