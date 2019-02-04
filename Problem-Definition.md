@@ -93,7 +93,7 @@ _Problem definition version 1.1_
 
 2. The device must have at least 3colors.
 
-3. Weight must not exceed 4 kg.
+3. Weight must not exceed 5 kg.
 
 4. The device must sort at least 10 resistors in 1 minute.
 
@@ -101,7 +101,7 @@ _Problem definition version 1.1_
 
 _Problem definition version 1.2_
 |---------------------------------|       
-| Design a resistor sorting machine whose cost must not exceed Rs.5000. It’s weight must not exceed 4kg and the device must have at least three colours. It must sort at least ten resistors in one minute. It must sort at least 40 resisters at a time. |
+| Design a resistor sorting machine whose cost must not exceed Rs.5000. It’s weight must not exceed 5 kg and the device must have at least three colours. It must sort at least ten resistors in one minute. It must sort at least 40 resisters at a time. |
 
 ### 1.3 Establish functions 
 1. It displays resistance of the resistor.
