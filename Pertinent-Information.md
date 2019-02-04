@@ -143,6 +143,8 @@ The manual method of counting the coins does not have any recording device for f
 ![fig3](https://user-images.githubusercontent.com/46898482/52174615-87f7a700-27bc-11e9-95b9-57213c64cc28.jpg)
 
                                                "Fig.3 coin sorting bot"
+Mechanism
+The coin sorting bot runs on the mechanism that the mechanical vibration of the upper plate due to electrical or mechanical set ups draws the coins to inclined planes where different type of coins are made to fall from different size of holes from which they get sorted by collecting in different cups.
 
 |SL. No | COMPONANTS USED | MECHANISMS	| LINKS |
 |-------|-----------------|-------------|-------|
