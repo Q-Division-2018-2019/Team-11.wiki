@@ -115,6 +115,13 @@ Table 1: Information collected by various sources
 |2|Plastic cups |To store gems|https://www.youtube.com/watch?v=pEQDG7iNwKY&feature=youtu.be
 
 
+_In the first place, using the Solidworks 3D modeling software I made the design of the color sorter and here’s its working principle:_
+
+Initially, the colored skittles which are held in the charger drop into the platform attached on the top servo motor.
+
+Then the servo motor rotates and brings the skittle to the color sensor which detects its color.
+
+After that the bottom servo motor rotates to the particular position and then the top servo motor rotates again till the skittle drop into the guide rail.
 
 ***
 
