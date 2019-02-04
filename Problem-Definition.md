@@ -34,7 +34,7 @@ Adults
 |12.|what should be the minimum area in which machine should be placed?|80*50 sq.cm|Constraint|
 |13.|Do you want your machine to indicate process Completion?|Yes it should|Function
 |14.|What amount of resisters do you want to sort at a time?|20|Constraint
-|15.|What should be the minimum durability of the machine?| 3 to 4 year's|Constraint
+
 ## Obtain the information through basic survey and customer interaction and arrive at requirements.
 
 |Sl.no| Observation and from Lit. Survey| Requirements|
