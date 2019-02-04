@@ -98,11 +98,9 @@ _Problem definition version 1.1_
 
 5. It must sort at least 20 resisters at a time continuously.
 
-6. Minimum durability of the machine should be at least 3 to 4 years.
-
 _Problem definition version 1.2_
 |---------------------------------|       
-| Design a resistor sorting machine whose cost must not exceed Rs.5000. It’s weight must not exceed 5 kg and  it should be able to be placed in 80*50 sq.cm area. It must sort at least five resistors in one minute. It must sort at least 20 resisters at a time continuously and must have the durability of at least 3 to 4 years. |
+| Design a resistor sorting machine whose cost must not exceed Rs.5000. It’s weight must not exceed 5 kg and  it should be able to be placed in 80*50 sq.cm area. It must sort at least five resistors in one minute. It must sort at least 20 resisters at a time continuously.|
 
 ### 1.3 Establish functions 
 1. It displays resistance of the resistor.
@@ -120,4 +118,4 @@ _Problem definition version 1.2_
 
 _Problem definition version 1.3_
 |-----------------------------------|
-|Design a resistor sorting machine which is compact, user friendly, attractive and automatic which can be easily carried from one place to another. It should be able to be placed in 80*50 sq.cm area.The device must weigh less than 5 kg, must cost less than Rs.5000.It should display the value of resistance of the different resistors. It should sort at least 5 resisters in one minute and it should sort at least 20 resisters at a time.Minimum durability of the machine should be at least 3 to 4 years.The device must sort the resistors on their value of resistance.It should count and display number of different resistors sorted.It should turn off automatically when not in use for more than ten minutes. It should indicate the process completion.
+|Design a resistor sorting machine which is compact, user friendly, attractive and automatic which can be easily carried from one place to another. It should be able to be placed in 80*50 sq.cm area.The device must weigh less than 5 kg, must cost less than Rs.5000.It should display the value of resistance of the different resistors. It should sort at least 5 resisters in one minute and it should sort at least 20 resisters at a time.The device must sort the resistors on their value of resistance.It should count and display number of different resistors sorted.It should turn off automatically when not in use for more than ten minutes. It should indicate the process completion.|
