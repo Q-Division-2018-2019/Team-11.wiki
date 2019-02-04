@@ -157,6 +157,30 @@ The manual method of counting the coins does not have any recording device for f
 
 Reference links:
 
+https://www.youtube.com/watch?v=EJt0h4ltVm0https://www.youtube.com/watch?v=EJt0h4ltVm0
+
+https://www.google.com/search?rlz=1C1CHBD_enIN833IN833&ei=SHxUXNTXOI2oyAPKt5zQBQ&q=resister+sorting+devices+protype+and+its+components&oq=resister+sorting+devices+protype+and+its+components&gs_l=psy-ab.3...0.0..186418...0.0..0.0.0.......0......gws-wiz.ftN0sS-Txb0
+
+https://www.instructables.com/id/Magical-Marble-Sorting-Machinehttps://www.youtube.com/watch?time_continue=46&v=Su7XWpVl-pI/
+
+https://www.youtube.com/watch?v=pEQDG7iNwKY&feature=youtu.be
+
+https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
+
+https://www.arduino.cc/en/Guide/HomePage
+
+https://en.wikipedia.org/wiki/Colour_sorter
+
+https://howtomechatronics.com/projects/arduino-color-sorter-project/
+
+https://www.youtube.com/watch?v=eubbUks_qKk
+
+https://www.youtube.com/watch?v=B4b35HEk0uk
+
+https://www.instructables.com/id/Self-sorting-Wooden-Coin-Bank/
+
+https://en.wikipedia.org/wiki/Currency-counting_machine#Coin_sorter
+
 
 
 
