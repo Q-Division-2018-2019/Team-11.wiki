@@ -48,6 +48,14 @@ Design a resistor sorting machine which is portable, compact, attractive and aut
 
 
 ***
+|Sl.No| Input| Output|
+|-----|------|-------|
+|1.|Resistors| Sorted resistors|
+|2.|AC Power supply| Number of resistors in different containers| 
+|3.||Value of resistance of different resistors|
+
+***
+
 
 ## **Functional Tree:**
 ![Functional tree](https://user-images.githubusercontent.com/46898482/52653612-4e3e4300-2f16-11e9-8c06-547c5242264e.png)
