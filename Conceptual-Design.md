@@ -21,6 +21,34 @@ Design a resistor sorting machine which is portable, compact, attractive and aut
 
 ***
 
+### User Interaction-system behaviour:
+![system user interaction](https://user-images.githubusercontent.com/46921060/52658641-9747c480-2f21-11e9-96dd-d27387077401.png)
+
+***
+
+### Use cases identified:
+
+* Switching (on/off).
+* Read resistance of resistor.
+* Sort resistors.
+
+
+|Steps| User actions| System actions|
+|-----|-------------|---------------|
+|1.|Switching(on/off)| |
+|A.| Turn On| |
+|B.||Supply power to all electronic components|
+|C.| Turn Off||
+|D.|| Cut power supply from all the electronic components|
+|2.|Read resistance of resistor||
+|A.|| Identify the value of resistance of resistor.|
+|3.| Sort resistors||
+|A.|| Sort resistors on their value of resistance|
+|B.| Unload the containers containing different resistors||
+
+
+***
+
 ## **Functional Tree:**
 ![Functional tree](https://user-images.githubusercontent.com/46898482/52653612-4e3e4300-2f16-11e9-8c06-547c5242264e.png)
 
