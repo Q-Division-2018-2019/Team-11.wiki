@@ -18,3 +18,24 @@ Design a resistor sorting machine which is portable, compact, attractive and aut
 |4.|Counting number of each different resistors.
 |5.|Indicating process completion.
 |6.|Switching off automatically when machine is not in use for 10 minutes. 
+
+***
+
+## **Functional Tree:**
+![Functional tree](https://user-images.githubusercontent.com/46898482/52653612-4e3e4300-2f16-11e9-8c06-547c5242264e.png)
+
+***
+## **Glass box:**
+![Glass box](https://user-images.githubusercontent.com/46898482/52653630-55fde780-2f16-11e9-8596-1000f33ec1d4.png)
+
+***
+## Morphological Chart
+|Sl.no|Function	|Mean 1|	Mean 2	|Mean 3	|Mean 4 |
+|-----|---------|------|--------|-------|-------|
+| 1.| Storage (Before sorting)	|Manual input of resistors.	|Stored in a vibrating box.	|Tray which holds resistors.|Conveyor belt.
+|2.|Reading the values of resistor	|Colour sensors.|	Arduino breadboard setup.|	Current sensors	|Using Ohm meter.
+|3.|Sorting     |resistors.	|Oscillating model  at particular degree.|	Pick and place.	| Drop down(Rotation)	| Rotating arm.
+|4.|Indication of process completion.|LED|Buzzer	|Displays|Bluetooth notification.
+|5.| Storage. (After sorting)|Plastic Cups placed in order.|Containers on Wheel.|On different labelled sheet.|Box with compartments.
+
+***
