@@ -65,7 +65,7 @@ Design a resistor sorting machine which is portable, compact, attractive and aut
 ![Glass box](https://user-images.githubusercontent.com/46898482/52653630-55fde780-2f16-11e9-8596-1000f33ec1d4.png)
 
 ***
-## Morphological Chart
+## Morphological Chart:
 |Sl.no|Function	|Mean 1|	Mean 2	|Mean 3	|Mean 4 |
 |-----|---------|------|--------|-------|-------|
 | 1.| Storage (Before sorting)	|Manual input of resistors.	|Stored in a vibrating box.	|Tray which holds resistors.|Conveyor belt.
@@ -74,7 +74,7 @@ Design a resistor sorting machine which is portable, compact, attractive and aut
 |4.|Indication of process completion.|LED|Buzzer	|Displays|Bluetooth notification.
 |5.| Storage. (After sorting)|Plastic Cups placed in order.|Containers on Wheel.|On different labelled sheet.|Box with compartments.
 
-## CONCEPTS
+## CONCEPTS:
 ![concept.1](https://user-images.githubusercontent.com/46948794/52681115-c5002e00-2f60-11e9-9743-861e147bbe96.jpg)
                             
                                           "concept.1"
