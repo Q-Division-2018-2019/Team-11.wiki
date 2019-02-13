@@ -75,6 +75,6 @@ Design a resistor sorting machine which is portable, compact, attractive and aut
 |5.| Storage. (After sorting)|Plastic Cups placed in order.|Containers on Wheel.|On different labelled sheet.|Box with compartments.
 
 ## CONCEPTS
-
+![concept.1](https://user-images.githubusercontent.com/46948794/52681115-c5002e00-2f60-11e9-9743-861e147bbe96.jpg)
 
 ***
