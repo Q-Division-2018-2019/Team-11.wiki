@@ -70,7 +70,7 @@ Design a resistor sorting machine which is portable, compact, attractive and aut
 |-----|---------|------|--------|-------|-------|
 | 1.| Storage (Before sorting)	|Manual input of resistors.	|Stored in a vibrating box.	|Tray which holds resistors.|Conveyor belt.
 |2.|Reading the values of resistor	|Colour sensors.|	Arduino breadboard setup.|	Current sensors	|Using Ohm meter.
-|3.|Sorting     |resistors.	|Oscillating model  at particular degree.|	Pick and place.	| Drop down(Rotation)	| Rotating arm.
+|3.|Sorting   resistors.|Oscillating model  at particular degree.|	Pick and place.	| Drop down(Rotation)	| Rotating arm.
 |4.|Indication of process completion.|LED|Buzzer	|Displays|Bluetooth notification.
 |5.| Storage. (After sorting)|Plastic Cups placed in order.|Containers on Wheel.|On different labelled sheet.|Box with compartments.
 
