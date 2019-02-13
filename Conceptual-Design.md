@@ -76,7 +76,15 @@ Design a resistor sorting machine which is portable, compact, attractive and aut
 
 ## CONCEPTS
 ![concept.1](https://user-images.githubusercontent.com/46948794/52681115-c5002e00-2f60-11e9-9743-861e147bbe96.jpg)
+                            
+                                  #      "concept.1"
 ![concept.2](https://user-images.githubusercontent.com/46948794/52681108-c2053d80-2f60-11e9-8989-868b3105d8c4.jpg)
+
+                                  #      "concept.1"
 ![concept.3](https://user-images.githubusercontent.com/46948794/52681104-bfa2e380-2f60-11e9-9a2c-f22fdff872a5.jpg)
+
+                                  #      "concept.1"
 ![concept.3](https://user-images.githubusercontent.com/46948794/52681118-c7628800-2f60-11e9-8a6a-cecac11d5280.jpg)
+
+                                  #      "concept.1"
 ***
