@@ -35,14 +35,14 @@ Design a resistor sorting machine which is portable, compact, attractive and aut
 
 |Steps| User actions| System actions|
 |-----|-------------|---------------|
-|1.|Switching(on/off)| |
+|1.|**Switching(on/off)**
 |A.| Turn On| |
 |B.||Supply power to all electronic components.|
 |C.| Turn Off||
 |D.|| Cuts power supply from all the electronic components.|
-|2.|Read resistance of resistor||
+|2.|**Read resistance of resistor**
 |A.|| Identify the value of resistance of resistor.|
-|3.| Sort resistors||
+|3.|**Sort resistors**
 |A.|| Sort resistors on their value of resistance.|
 |B.| Unload the containers containing different resistors.||
 
