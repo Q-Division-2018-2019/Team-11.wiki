@@ -8,7 +8,8 @@
 |5|user friendly|8|
 
 PUGH Chart
-|objectives|weightage|1	|2|3|4|
+|objectives|weightage|1|2|3|4|
+|----------|---------|-|-|-|-|
 |prtable|5|+|Datum|-|-|
 |compact|9|0|Datum|+|++|
 |attractive|6|-|Datum|-|0|
