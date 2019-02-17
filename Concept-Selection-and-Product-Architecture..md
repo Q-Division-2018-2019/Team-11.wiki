@@ -45,6 +45,8 @@
 ||automatic|0|This system is as automatic as design 2 as both runs automatically throughout the process.|
 ||User friendly|8|This is more user friendly as this can sort more resistors at a time due to its heavy capacity storing unsorted resistors.|
 
+### Selected design
+
 
 
 
