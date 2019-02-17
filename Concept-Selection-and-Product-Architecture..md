@@ -9,8 +9,8 @@
 
 ### PUGH Chart
 
-|objectives|weightage|1|2|3|4|
-|----------|---------|-|-|-|-|
+|objectives|weightage|    1   |    2   |    3   |    4   |
+|----------|---------|--------|--------|--------|--------|
 |prtable|5|+|Datum|-|-|
 |compact|9|0|Datum|+|++|
 |attractive|6|-|Datum|-|0|
@@ -24,7 +24,7 @@
 
 |Design no|objective|Score given|Justification|
 |---------|---------|-----------|-------------|
-|1|portable|5|More number of actuators which are heavy are not used and the hole system can be taken on a board.|
+|1|portable|5|More number of actuators which are heavy and are not used and the hole system can be taken on a board.|
 ||compact|0|The compact ability rank can be same as for design 2 as both are made up of similar components. |
 ||attractive|-6|It is less attractive as the system has normal vibrating box mechanism.|
 ||automatic|0|This is as automatic as design 2 as both runs automatic throughout the process.|
