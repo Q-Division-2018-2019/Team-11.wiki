@@ -45,12 +45,17 @@
 ||automatic|0|This system is as automatic as design 2 as both runs automatically throughout the process.|
 ||User friendly|8|This is more user friendly as this can sort more resistors at a time due to its heavy capacity storing unsorted resistors.|
 
+***
+
+***
+
 ### Selected design
 
+![selected design](https://user-images.githubusercontent.com/46898482/52861211-ca739900-3157-11e9-9d82-5e5bdc978b37.jpg)
 
+***
 
-
-
+***
 
 ### Clustering of sub-functions and functions in to sub system in glass box/function tree
 ![selected concept](https://user-images.githubusercontent.com/46948794/52916660-5f1cf900-3308-11e9-8659-1163953f4b64.jpg)
