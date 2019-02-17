@@ -60,5 +60,8 @@
 ### Clustering of sub-functions and functions in to sub system in glass box/function tree
 ![selected concept](https://user-images.githubusercontent.com/46948794/52916660-5f1cf900-3308-11e9-8659-1163953f4b64.jpg)
 
+### Identified list of subsystems.
+### Functional tree Vs Component hierarchy
+### System interaction details table.
 
 
