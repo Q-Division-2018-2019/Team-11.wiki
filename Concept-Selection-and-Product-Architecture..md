@@ -63,6 +63,11 @@
 ### Identified list of subsystems.
 
 ***
+1. Storing unit.
+1. Resistance identification unit.
+1. Separating unit
+1. Display and indication Unit.
+
 
 ### Functional tree Vs Component hierarchy
 
