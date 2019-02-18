@@ -88,6 +88,8 @@
 |Material interaction|1|0|0|
 |Spatial interaction|1|0|0|
 
+Resistance identification unit-->(material)The resistor is moved from storing box to holding metallic strips.
+Resistance identification unit-->(spatial)The resistor is placed exactly on the metallic strips from storing box.
 **Resistance identification unit**
 
 | |Storing unit|Separating unit|Display and indication|
@@ -97,6 +99,11 @@
 |Material interaction|1|0|0|
 |Spatial interaction|1|0|0|
 
+Separating unit-->(Data)the value of resistance is transferred. 
+Storing unit-->(Material)The resistor is moved from metallic strip holding to cups.
+Storing unit-->(spatial)moved resistor is filled exactly in cup which is controlled by motor.
+
+
 **Separating unit**
 
 | |Storing unit|Resistance identification unit|Display and indication|
@@ -105,6 +112,9 @@
 |Data interaction|0|0|1|
 |Material interaction|1|0|0|
 |Spatial interaction|0|0|0|
+
+Storing unit(material)-->resistor is transferred from metallic strips to storing box after sorting.  
+Display and indication-->(Data)Current reading is transferred from metallic strips to display.  
 
 **Display and indication**
 
