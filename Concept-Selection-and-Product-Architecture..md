@@ -1,11 +1,11 @@
 ### Weights assigned to prioritized objectives 
 |Sl.no|Objective|weightage|
 |-----|---------|---------|
-|1|portable|5| 
-|2|compact|9|
-|3|attractive|6|
-|4|automatic|7|
-|5|user friendly|8|
+|1|compact|9|
+|2|user friendly|8|
+|3|automatic|7|
+|4|attractive|6|
+|5|portable|5| 
 
 ### PUGH Chart
 
