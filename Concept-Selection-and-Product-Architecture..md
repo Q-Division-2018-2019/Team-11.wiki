@@ -78,6 +78,40 @@
 
 ### System interaction details table.
 
+**Storing unit** 
 
+| |Resistance identification unit|Separating unit|Display and indication|
+|-|------------------------------|---------------|----------------------|
+|Energy interaction||||
+|Data interaction||||
+|Material interaction||||
+|Spatial interaction||||
+
+**Resistance identification unit**
+
+| |Storing unit|Separating unit|Display and indication|
+|-|----------------------|---------------|------------|
+|Energy interaction||||
+|Data interaction||||
+|Material interaction||||
+|Spatial interaction||||
+
+**Separating unit**
+
+| |Storing unit|Resistance identification unit|Display and indication|
+|-|------------------------------|---------------|----------------------|
+|Energy interaction||||
+|Data interaction||||
+|Material interaction||||
+|Spatial interaction||||
+
+**Display and indication**
+
+| |Storing unit|Resistance identification unit|Separating unit|
+|-|------------------------------|---------------|----------------------|
+|Energy interaction||||
+|Data interaction||||
+|Material interaction||||
+|Spatial interaction||||
 
 ***
