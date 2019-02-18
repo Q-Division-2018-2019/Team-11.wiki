@@ -59,6 +59,7 @@
 
 ### Clustering of sub-functions and functions in to sub system in glass box/function tree
 
+![glass box](https://user-images.githubusercontent.com/46898482/52929272-c28b4300-3369-11e9-8ad9-ae810ea44e46.jpg)
 
 ### Identified list of subsystems.
 
