@@ -9,9 +9,9 @@
 
 ### PUGH Chart
 
-|objectives|weightage|    1   |    2   |    3   |    4   |
+|objectives|weightage|Design 1|Design 2|Design 3|Design 4|
 |----------|---------|--------|--------|--------|--------|
-|prtable|5|+|Datum|-|-|
+|portable|5|+|Datum|-|-|
 |compact|9|0|Datum|+|++|
 |attractive|6|-|Datum|-|0|
 |automatic|7|0|Datum|0|0|
@@ -82,36 +82,36 @@
 
 | |Resistance identification unit|Separating unit|Display and indication|
 |-|------------------------------|---------------|----------------------|
-|Energy interaction||||
-|Data interaction||||
-|Material interaction||||
-|Spatial interaction||||
+|Energy interaction|0|0|0|
+|Data interaction|0|0|0|
+|Material interaction|1|0|0|
+|Spatial interaction|1|0|0|
 
 **Resistance identification unit**
 
 | |Storing unit|Separating unit|Display and indication|
 |-|----------------------|---------------|------------|
-|Energy interaction||||
-|Data interaction||||
-|Material interaction||||
-|Spatial interaction||||
+|Energy interaction|0|0|0|
+|Data interaction|0|1|0|
+|Material interaction|1|0|0|
+|Spatial interaction|1|0|0|
 
 **Separating unit**
 
 | |Storing unit|Resistance identification unit|Display and indication|
 |-|------------------------------|---------------|----------------------|
-|Energy interaction||||
-|Data interaction||||
-|Material interaction||||
-|Spatial interaction||||
+|Energy interaction|0|0|0|
+|Data interaction|0|0|1|
+|Material interaction|1|0|0|
+|Spatial interaction|0|0|0|
 
 **Display and indication**
 
 | |Storing unit|Resistance identification unit|Separating unit|
 |-|------------------------------|---------------|----------------------|
-|Energy interaction||||
-|Data interaction||||
-|Material interaction||||
-|Spatial interaction||||
+|Energy interaction|0|0|0|
+|Data interaction|0|0|0|
+|Material interaction|0|0|0|
+|Spatial interaction|0|0|0|
 
 ***
