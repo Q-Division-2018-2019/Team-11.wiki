@@ -69,7 +69,10 @@
 1. Display and indication Unit.
 
 
+***
+
 ### Functional tree Vs Component hierarchy
+![hierarchy](https://user-images.githubusercontent.com/46948794/52924489-0f175400-3353-11e9-90b4-1326cc707893.jpg)
 
 ***
 
