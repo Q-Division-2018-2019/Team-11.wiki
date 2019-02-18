@@ -76,6 +76,8 @@
 ![hierarchy](https://user-images.githubusercontent.com/46948794/52924489-0f175400-3353-11e9-90b4-1326cc707893.jpg)
 
 ***
+***
+
 
 ### System interaction details table.
 
@@ -90,6 +92,9 @@
 
 Resistance identification unit-->(material)The resistor is moved from storing box to holding metallic strips.
 Resistance identification unit-->(spatial)The resistor is placed exactly on the metallic strips from storing box.
+
+***
+
 **Resistance identification unit**
 
 | |Storing unit|Separating unit|Display and indication|
@@ -104,6 +109,8 @@ Storing unit-->(Material)The resistor is moved from metallic strip holding to cu
 Storing unit-->(spatial)moved resistor is filled exactly in cup which is controlled by motor.
 
 
+***
+
 **Separating unit**
 
 | |Storing unit|Resistance identification unit|Display and indication|
@@ -115,6 +122,8 @@ Storing unit-->(spatial)moved resistor is filled exactly in cup which is control
 
 Storing unit(material)-->resistor is transferred from metallic strips to storing box after sorting.  
 Display and indication-->(Data)Current reading is transferred from metallic strips to display.  
+
+***
 
 **Display and indication**
 
