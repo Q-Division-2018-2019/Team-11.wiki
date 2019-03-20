@@ -55,6 +55,9 @@
 ***
 
 ## INDICATION UNIT
+### Circuit diagram
+![2](https://user-images.githubusercontent.com/46898482/54657050-f931b600-4aed-11e9-962f-eea6fe43f0b6.png)
+### Flow chart
 ![indication unit](https://user-images.githubusercontent.com/46898482/54656579-36954400-4aec-11e9-93bc-33da9dda7eaa.png)
 ### Bill of materials
 |SL no|Part Name|Materials with which the part is made up of|Description about part|Quantity required|
@@ -62,11 +65,19 @@
 |1|LED|Semiconductor materials.|A type of visual indication.|01|
 |2|Arduino(MEGA 2560)|___________|Microcontroller |01|
 |3|Container|Acrylic sheet.|It store the  unsorted resistors.|01|
-### CIRCUIT DIAGRAM
-![2](https://user-images.githubusercontent.com/46898482/54657050-f931b600-4aed-11e9-962f-eea6fe43f0b6.png)
+
+
+***
+
+
+***
 
 
 
+
+
+
+### CIRCUIT DIAGRAMS
 
 
 ![LAST COMPLETE CIRCUIT](https://user-images.githubusercontent.com/46898482/54657051-f9ca4c80-4aed-11e9-9883-fab48fc348c3.png)
