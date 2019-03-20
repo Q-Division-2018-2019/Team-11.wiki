@@ -22,7 +22,7 @@
 
 ## SEPARATING UNIT
 ### Circuit diagram
-### https://user-images.githubusercontent.com/46898482/54657055-fa62e300-4aed-11e9-8924-57886d459560.png
+![3](https://user-images.githubusercontent.com/46898482/54657055-fa62e300-4aed-11e9-8924-57886d459560.png)
 ### Flow chart
 ![3](https://user-images.githubusercontent.com/46898482/54656581-372dda80-4aec-11e9-8c1f-255d06e19737.png)
 ### Bill of materials
