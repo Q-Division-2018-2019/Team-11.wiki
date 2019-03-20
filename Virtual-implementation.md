@@ -3,7 +3,7 @@
 ### Circuit diagram
 ![1](https://user-images.githubusercontent.com/46898482/54657796-e5d41a00-4af0-11e9-8024-1bd7e380ce04.png)
 ### Flow chart
-
+![2](https://user-images.githubusercontent.com/46898482/54657932-4d8a6500-4af1-11e9-90c6-b19cead7f172.png)
 ### Bill of materials
 |SL no|Part Name|Materials with which the part is made up of|Description about part|Quantity required|
 |-----|---------|-------------------------------------------|----------------------|-----------------|
@@ -41,7 +41,7 @@
 ### Circuit diagram
 
 ### Flow chart
-![2](https://user-images.githubusercontent.com/46898482/54656580-372dda80-4aec-11e9-9377-ae3fddeee245.png)
+
 ### Bill of materials
 |SL no|Part Name|Materials with which the part is made up of|Description about part|Quantity required|
 |-----|---------|-------------------------------------------|----------------------|-----------------|
