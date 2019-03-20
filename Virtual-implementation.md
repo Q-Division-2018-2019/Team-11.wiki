@@ -39,7 +39,7 @@
 
 ##  STORING UNIT
 ### Circuit diagram
-
+![3](https://user-images.githubusercontent.com/46898482/54658340-eff71800-4af2-11e9-9307-6da1386604ce.png)
 ### Flow chart
 ![4](https://user-images.githubusercontent.com/46898482/54658092-dd301380-4af1-11e9-877a-6539d85afb37.png)
 ### Bill of materials
