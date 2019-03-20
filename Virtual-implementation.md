@@ -5,6 +5,7 @@
 |2|Arduino(MEGA 2560)|___________|Microcontroller |01|
 |3|Container|Acrylic sheet.|It store the  unsorted resistors.|01|
 
+
 ### IDENTIFICATION UNIT:
 |SL no|Part Name|Materials with which the part is made up of|Description about part|Quantity required|
 |-----|---------|-------------------------------------------|----------------------|-----------------|
@@ -17,16 +18,16 @@
 
 
 
-
-
-
-
 ### SEPARATING UNIT:
 |SL no|Part Name|Materials with which the part is made up of|Description about part|Quantity required|
 |-----|---------|-------------------------------------------|----------------------|-----------------|
 |1|9G Micro Servo.|Plastic gears, metal gears.|Rotates to and fro, used in robotic arm.|01|
 |2|Arduino(MEGA 2560)|____________|Microcontroller.|01|
 |3|Stand.|PVC pipe.|It gives support.|01|
+
+
+
+
 
 ### STORING UNIT:
 |SL no|Part Name|Materials with which the part is made up of|Description about part|Quantity required|
@@ -35,6 +36,9 @@
 |2|Servo motor.|Plastic gears, metal gears.|Rotates 360 degree.|01|
 |3|Nuts.|Iron|Mechanical support|	
 |4|Bolts.|Iron|Mechanical support|	
+
+
+***
 
 
 ## FLOW CHARTS
@@ -50,3 +54,5 @@
 
 ### STORING UNIT
 ![2](https://user-images.githubusercontent.com/46898482/54656580-372dda80-4aec-11e9-9377-ae3fddeee245.png)
+
+***
