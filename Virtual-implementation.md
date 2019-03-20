@@ -1,11 +1,11 @@
-## INDICATION UNIT:
+###  INDICATION UNIT:
 |SL no|Part Name|Materials with which the part is made up of|Description about part|Quantity required|
 |-----|---------|-------------------------------------------|----------------------|-----------------|
 |1|LED|Semiconductor materials.|A type of visual indication.|01|
 |2|Arduino(MEGA 2560)|___________|Microcontroller |01|
 |3|Container|Acrylic sheet.|It store the  unsorted resistors.|01|
 
-## IDENTIFICATION UNIT:
+### IDENTIFICATION UNIT:
 |SL no|Part Name|Materials with which the part is made up of|Description about part|Quantity required|
 |-----|---------|-------------------------------------------|----------------------|-----------------|
 |1|Stepper motor. (Attached to roller in the unsorted storage unit)|Metal gears.|It is a brushless DC motor. Rotates 360 degree.|01|
@@ -21,14 +21,14 @@
 
 
 
-## SEPARATING UNIT:
+### SEPARATING UNIT:
 |SL no|Part Name|Materials with which the part is made up of|Description about part|Quantity required|
 |-----|---------|-------------------------------------------|----------------------|-----------------|
 |1|9G Micro Servo.|Plastic gears, metal gears.|Rotates to and fro, used in robotic arm.|01|
 |2|Arduino(MEGA 2560)|____________|Microcontroller.|01|
 |3|Stand.|PVC pipe.|It gives support.|01|
 
-## STORING UNIT:
+### STORING UNIT:
 |SL no|Part Name|Materials with which the part is made up of|Description about part|Quantity required|
 |-----|---------|-------------------------------------------|----------------------|-----------------|
 |1|Circular  cup tray.|Plastic.|Stores sorted resistors.|1(5 cups)|
