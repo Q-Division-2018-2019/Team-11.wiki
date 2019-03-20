@@ -48,3 +48,7 @@
 |2|Arduino(MEGA 2560)|___________|Microcontroller |01|
 |3|Container|Acrylic sheet.|It store the  unsorted resistors.|01|
 
+
+
+
+![2](https://user-images.githubusercontent.com/46898482/54657050-f931b600-4aed-11e9-962f-eea6fe43f0b6.png)
