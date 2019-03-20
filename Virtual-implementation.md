@@ -38,11 +38,15 @@
 
 
 ## FLOW CHARTS
+
+### INDICATION UNIT
 ![indication unit](https://user-images.githubusercontent.com/46898482/54656579-36954400-4aec-11e9-93bc-33da9dda7eaa.png)
 
-![2](https://user-images.githubusercontent.com/46898482/54656580-372dda80-4aec-11e9-9377-ae3fddeee245.png)
+### IDENTIFICATION UNIT 
+![4](https://user-images.githubusercontent.com/46898482/54656582-37c67100-4aec-11e9-93ea-ae41c2d017d6.png)
 
+### SEPARATING UNIT
 ![3](https://user-images.githubusercontent.com/46898482/54656581-372dda80-4aec-11e9-8c1f-255d06e19737.png)
 
-
-![4](https://user-images.githubusercontent.com/46898482/54656582-37c67100-4aec-11e9-93ea-ae41c2d017d6.png)
+### STORING UNIT
+![2](https://user-images.githubusercontent.com/46898482/54656580-372dda80-4aec-11e9-9377-ae3fddeee245.png)
