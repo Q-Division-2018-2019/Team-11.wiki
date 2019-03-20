@@ -1,12 +1,7 @@
-###  INDICATION UNIT:
-|SL no|Part Name|Materials with which the part is made up of|Description about part|Quantity required|
-|-----|---------|-------------------------------------------|----------------------|-----------------|
-|1|LED|Semiconductor materials.|A type of visual indication.|01|
-|2|Arduino(MEGA 2560)|___________|Microcontroller |01|
-|3|Container|Acrylic sheet.|It store the  unsorted resistors.|01|
 
+### IDENTIFICATION UNIT 
+![4](https://user-images.githubusercontent.com/46898482/54656582-37c67100-4aec-11e9-93ea-ae41c2d017d6.png)
 
-### IDENTIFICATION UNIT:
 |SL no|Part Name|Materials with which the part is made up of|Description about part|Quantity required|
 |-----|---------|-------------------------------------------|----------------------|-----------------|
 |1|Stepper motor. (Attached to roller in the unsorted storage unit)|Metal gears.|It is a brushless DC motor. Rotates 360 degree.|01|
@@ -16,9 +11,12 @@
 |5|Bolt.|Iron|Mechanical support|	
 
 
+***
 
 
-### SEPARATING UNIT:
+### SEPARATING UNIT
+![3](https://user-images.githubusercontent.com/46898482/54656581-372dda80-4aec-11e9-8c1f-255d06e19737.png)
+
 |SL no|Part Name|Materials with which the part is made up of|Description about part|Quantity required|
 |-----|---------|-------------------------------------------|----------------------|-----------------|
 |1|9G Micro Servo.|Plastic gears, metal gears.|Rotates to and fro, used in robotic arm.|01|
@@ -28,8 +26,9 @@
 
 
 
+### STORING UNIT
+![2](https://user-images.githubusercontent.com/46898482/54656580-372dda80-4aec-11e9-9377-ae3fddeee245.png)
 
-### STORING UNIT:
 |SL no|Part Name|Materials with which the part is made up of|Description about part|Quantity required|
 |-----|---------|-------------------------------------------|----------------------|-----------------|
 |1|Circular  cup tray.|Plastic.|Stores sorted resistors.|1(5 cups)|
@@ -37,23 +36,12 @@
 |3|Nuts.|Iron|Mechanical support|	
 |4|Bolts.|Iron|Mechanical support|	
 
-
-***
-
-
-## FLOW CHARTS
-
 ### INDICATION UNIT
 ![indication unit](https://user-images.githubusercontent.com/46898482/54656579-36954400-4aec-11e9-93bc-33da9dda7eaa.png)
 
-### IDENTIFICATION UNIT 
-![4](https://user-images.githubusercontent.com/46898482/54656582-37c67100-4aec-11e9-93ea-ae41c2d017d6.png)
+|SL no|Part Name|Materials with which the part is made up of|Description about part|Quantity required|
+|-----|---------|-------------------------------------------|----------------------|-----------------|
+|1|LED|Semiconductor materials.|A type of visual indication.|01|
+|2|Arduino(MEGA 2560)|___________|Microcontroller |01|
+|3|Container|Acrylic sheet.|It store the  unsorted resistors.|01|
 
-### SEPARATING UNIT
-![3](https://user-images.githubusercontent.com/46898482/54656581-372dda80-4aec-11e9-8c1f-255d06e19737.png)
-
-### STORING UNIT
-![2](https://user-images.githubusercontent.com/46898482/54656580-372dda80-4aec-11e9-9377-ae3fddeee245.png)
-
-***
-## CIRCUIT DIAGRAMS
