@@ -40,3 +40,4 @@
 ## FLOW CHARTS
 ![indication unit](https://user-images.githubusercontent.com/46898482/54656579-36954400-4aec-11e9-93bc-33da9dda7eaa.png)
 
+![2](https://user-images.githubusercontent.com/46898482/54656580-372dda80-4aec-11e9-9377-ae3fddeee245.png)
