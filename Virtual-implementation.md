@@ -56,3 +56,4 @@
 ![2](https://user-images.githubusercontent.com/46898482/54656580-372dda80-4aec-11e9-9377-ae3fddeee245.png)
 
 ***
+## CIRCUIT DIAGRAMS
