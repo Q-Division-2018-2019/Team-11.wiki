@@ -3,7 +3,7 @@
 |-----|----------------------|------------------|-----------|
 |1|stepper motor 28BYJ-48|1|for roller rotation|
 |2|Foam sheet(10mm)|(27*17)|to make different components|
-|3|M5(25mm) nut and bolts|12 pices|for support|
+|3|M5(25mm) nut and bolts|12 pieces|for support|
 |4|L clamp(1 inch)|2|To hold stand on the base|
 |5|L clamp(0.5 inch)|2|To  hold storage box on stand|
 |6|nails|10 pieces|support|
