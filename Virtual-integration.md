@@ -30,3 +30,5 @@
 |18|L clamp(1 inch)|2|To hold stand on the base|
 |19|L clamp(0.5 inch)|2|To  hold storage box on stand|
 |20|nails|10 pieces|support|
+|21|Bread Board|1 |for connections|
+|22|Voltage Divider|1|for supplying 5V to servo and current sensor |
