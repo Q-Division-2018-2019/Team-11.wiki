@@ -73,8 +73,7 @@
 ***
 
 ### Functional tree Vs Component hierarchy
-![hierarchy](https://user-images.githubusercontent.com/46948794/52924489-0f175400-3353-11e9-90b4-1326cc707893.jpg)
-
+![fn tree vs component hierarchy](https://user-images.githubusercontent.com/46898482/57191545-a8163e00-6f44-11e9-9497-1e20f51d9e79.png)
 ***
 ***
 
