@@ -116,4 +116,4 @@ _Problem definition version 1.2_
 
 _Problem definition version 1.3_
 |-----------------------------------|
-|Design a resistor sorting machine which is compact, user friendly, attractive and automatic which can be easily carried from one place to another. It should be able to be placed in 60*50 sq.cm area.The device must weigh less than 3 kg, must cost less than Rs.3000.It should display the value of resistance of the different resistors.It should sort at least 6 resisters at a time.The device must sort the resistors on their value of resistance. It should indicate the process completion.It should run on AC supply|
+|Design a resistor sorting machine which is compact, user friendly, attractive and automatic which can be easily carried from one place to another. It should be able to be placed in 60*50 sq.cm area.The device must weigh less than 3 kg, must cost less than Rs.3000.It should display the value of resistance of the different resistors.It should sort at least 6 resisters at a time.The device must sort the resistors on their value of resistance. It should indicate the process completion.It should operate on AC supply|
