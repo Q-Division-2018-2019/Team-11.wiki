@@ -1,9 +1,10 @@
 # Separating unit
 ### Fabrication Plan:
-
+|      Two wires are taken on the arms and connected to current sensor circuit to check current through fallen resistor on them.One arm is connected to servo,after sensing the current arduino sends signal to move servo attached arm thus resistor fall down.|
 ***
 ### Interaction:
-
+|    There is interaction between storage box and this system as resistors fall due to the roller rotation.
+Also the conducting arms have interaction with resistors and arduino to rotate Storage unit servo motor. |
 ***
 
 ###  Bill of materials
