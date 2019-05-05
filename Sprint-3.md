@@ -7,3 +7,5 @@
 |4|L clamp(1 inch)|2|To hold stand on the base|
 |5|L clamp(0.5 inch)|2|To  hold storage box on stand|
 |6|nails|10 pieces|support|
+### Sub system photo
+![sprint 3](https://user-images.githubusercontent.com/46948794/57193706-de12ec80-6f5b-11e9-9419-adb2063e6c18.jpg)
