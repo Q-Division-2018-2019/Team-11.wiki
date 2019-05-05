@@ -58,7 +58,7 @@
 ### Circuit diagram
 ![2](https://user-images.githubusercontent.com/46898482/54657050-f931b600-4aed-11e9-962f-eea6fe43f0b6.png)
 ### Flow chart
-![indication unit](https://user-images.githubusercontent.com/46898482/54656579-36954400-4aec-11e9-93bc-33da9dda7eaa.png)
+![indication unit](https://user-images.githubusercontent.com/46898482/57191551-ac425b80-6f44-11e9-9836-cf2f4dfdbcf1.png)
 ### Bill of materials
 |SL no|Part Name|Materials with which the part is made up of|Description about part|Quantity required|
 |-----|---------|-------------------------------------------|----------------------|-----------------|
