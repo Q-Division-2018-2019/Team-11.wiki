@@ -1,4 +1,11 @@
 # Separating unit
+### Fabrication Plan:
+
+***
+### Interaction:
+
+***
+
 ###  Bill of materials
 |sl.no|Name of the consumable|Quantity|description|
 |-----|----------------------|------------------|-----------|
