@@ -1,9 +1,9 @@
-# Dispensing unit
+## Dispensing unit
 ### Fabrication Plan:
-
+Simple box is made to store the resistors as a dispensing unit and is fixed on a stand of 10mm thick foam sheet with the help of L clamp. cylindrical shaped thermocol is cut down and V shaped cutting is done in that cylinder perpendicular to its circular surface, this cylinder is attached to the 360 degree rotating stepper motor. This stepper motor is fitted in the stand of 10mm thick foam sheet.
 ***
 ### Interaction:
-
+When the stepper motor rotates in 360 degree, single resistor is carried from the dispensing unit(storage) to the conducting strips(arms).Resistor completes the circuit by connecting two conducting strips.Then the current flown through the resistor is sensed by the current sensor which in turn sends the data to the aurduino for further operations.
 ***
 
 ### Bill of materials:
