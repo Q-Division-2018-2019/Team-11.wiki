@@ -1,5 +1,5 @@
-### Sub system:Identification unit
-### Bill of materials of full system
+## Sub system:Identification unit
+### Bill of materials:
 |sl.no|Name of the consumable|Quantity|description|
 |-----|----------------------|------------------|-----------|
 |1|stepper motor 28BYJ-48|1|for roller rotation|
