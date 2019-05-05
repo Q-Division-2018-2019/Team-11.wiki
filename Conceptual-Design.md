@@ -15,9 +15,8 @@ Design a resistor sorting machine which is portable, compact, attractive and aut
 |1.|Storing of Resistor.
 |2.|Sorting.
 |3.|Displaying the values of resistance.
-|4.|Counting number of each different resistors.
-|5.|Indicating process completion.
-|6.|Switching off automatically when machine is not in use for 10 minutes. 
+|4.|Indicating process completion.
+ 
 
 ***
 
@@ -39,7 +38,7 @@ Design a resistor sorting machine which is portable, compact, attractive and aut
 |A.| Turn On| |
 |B.||Supply power to all electronic components.|
 |C.| Turn Off||
-|D.|| Cuts power supply from all the electronic components.|
+|D.|| Cuts power supply for all the electronic components.|
 |**2.**|**Read resistance of resistor**
 |A.|| Identify the value of resistance of resistor.|
 |**3.**|**Sort resistors**
