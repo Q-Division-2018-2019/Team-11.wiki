@@ -1,5 +1,5 @@
-### sub system: Separating unit
-### Bill of materials
+# Separating unit
+###  Bill of materials
 |sl.no|Name of the consumable|Quantity|description|
 |-----|----------------------|------------------|-----------|
 |1|Foam sheet|10mm (5*20)|holds conducting strips|
