@@ -8,3 +8,5 @@
 |5|acrylic sheet (10*1) 0.5mm| 2 pieces|conducting arms|
 |6|M3(45mm) nut and bolts|2 pices|for support|
 |7|M5(15mm) nut and bolts|4 pices|for support|
+### Subsystem photo
+![sprint 1](https://user-images.githubusercontent.com/46948794/57193699-ca678600-6f5b-11e9-97d9-328fb84eb419.jpg)
