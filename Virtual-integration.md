@@ -17,18 +17,16 @@
 |5|acrylic sheet (10*1) 0.5mm| 2 pieces|conducting arms|
 |6|M3(45mm) nut and bolts|2 pices|for support|
 |7|M5(15mm) nut and bolts|4 pices|for support|
-|-----|----------------------|------------------|-----------|
 |8|servo MG995|1|revolves in 180 degree|
 |9|pvc pipes(2.5 inch)|4 pieces(6.5 cm)|for storing resistors|
 |10|Foam sheet|(10mm)12.5 radius|base for storing unit|
 |11|L clamp(0.5inch)|8|to attach cups to the base|
 |12|M3(15mm) bolt|16|to attach cups to the base|
-|12|M3(60mm) bolt|4|to attach servo to the base|
-|13|M2(20mm) bolt|8|to attach servo cap to the base|
-|-----|----------------------|------------------|-----------|
-|14|stepper motor 28BYJ-48|1|for roller rotation|
-|15|Foam sheet(10mm)|(27*17)|to make different components|
-|16|M5(25mm) nut and bolts|12 pices|for support|
-|17|L clamp(1 inch)|2|To hold stand on the base|
-|18|L clamp(0.5 inch)|2|To  hold storage box on stand|
-|19|nails|10 pieces|support|
+|13|M3(60mm) bolt|4|to attach servo to the base|
+|14|M2(20mm) bolt|8|to attach servo cap to the base|
+|15|stepper motor 28BYJ-48|1|for roller rotation|
+|16|Foam sheet(10mm)|(27*17)|to make different components|
+|17|M5(25mm) nut and bolts|12 pices|for support|
+|18|L clamp(1 inch)|2|To hold stand on the base|
+|19|L clamp(0.5 inch)|2|To  hold storage box on stand|
+|20|nails|10 pieces|support|
