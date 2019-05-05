@@ -2,7 +2,7 @@
 ![full system](https://user-images.githubusercontent.com/46948794/57193710-e703be00-6f5b-11e9-8e0b-d040908c5494.jpg)
 
 ### Flow chart of entire system
-
+![full system flow chart](https://user-images.githubusercontent.com/46948794/57194569-0273c680-6f66-11e9-909a-a0ed2c9114c5.jpg)
 
 ### Circuit diagram of entire system
 ![full circuit diagram](https://user-images.githubusercontent.com/46898482/57192621-190f2300-6f50-11e9-8b60-5b19822f4962.png)
