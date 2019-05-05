@@ -1,5 +1,5 @@
 ### Image of assembly of entire system
-
+![full system](https://user-images.githubusercontent.com/46948794/57193710-e703be00-6f5b-11e9-8e0b-d040908c5494.jpg)
 
 ### Flow chart of entire system
 
