@@ -4,8 +4,7 @@ Design a resistor sorting machine which is portable, compact, attractive and aut
               The device must weigh less than 3 kg, must cost less than Rs.3000. It should display the value of resistance of the different resistors. It should sort at least 6 resisters in one minute and it should sort at least 6 resisters at a time. The device must sort the resistors on their value of resistance. It must be user friendly and eco-friendly. It should run on current supply(DC supply).
 
 ## Black box:
-![Black box](https://user-images.githubusercontent.com/46898482/52653626-51d1ca00-2f16-11e9-9f2c-0bab0ecd2e2d.png)
-
+![black box](https://user-images.githubusercontent.com/46898482/57191549-ab112e80-6f44-11e9-8ca3-6bbaac5e773c.png)
 ***
 
 
