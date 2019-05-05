@@ -1,9 +1,9 @@
 ## Storing unit
 ### Fabrication Plan:
-
+PVC pipes are used as cups which are fitted on the round foam sheet to store the resistor after sorting.Round foam sheet(base for storage unit after sorting resistors) is attached to the 180 degree rotating servo motor which in turn attached to the base of the whole system withe help of the nut and bolts.
 ***
 ### Interaction:
-After sensing the current flowing through the resistor by the current sensor, arduino receives the input data from the current sensor and calculate the resistance of the resistor. Then arduino sends the signal to the lower servo motor to rotate in particular angle and then one of the condicting strip(arm) is moved in 45 degree just to make resistor to fall in the below cup and retut
+After sensing the current flowing through the resistor by the current sensor, arduino receives the input data from the current sensor and calculate the resistance of the resistor. Then arduino sends the signal to the lower servo motor to rotate in particular angle and then one of the conducting strip(arm) is moved in 45 degree just to make resistor to fall in the below cup and all the components returns to their initial positions.
 ***
 
 
