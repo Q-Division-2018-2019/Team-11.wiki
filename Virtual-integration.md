@@ -8,3 +8,4 @@
 
 
 ### Bill of materials of full system
+|sl.no|
