@@ -21,27 +21,27 @@ Adults
 |Sl.no|Questions such as| Answers| This question helps the designer to identify|
 |-----|-----------------|--------|---------------------------------------------|
 |1.|What should be the size of sorting machine?|Compact| Objective
-|2.|What amount of budget are you ready to invest to this product?|Less than Rs.5000 |Constraint
+|2.|What amount of budget are you ready to invest to this product?|Less than Rs.3000 |Constraint
 |3.|Do you want your machine to be movable or to be fixed at a place?|It must be portable.|Objective|
 |4.|How many resistors you wish to sort per minute?|At least 5|Constraint                 
-|5.|whether it should turn off automatically when it is not in use after a particular time period?|Yes of course|Function|         
+|5.|whether it should turn off automatically when it is not in use after a particular time period?|no it should not|Function|         
 |6.|Do you want it to run automatically or manually?|Automatically|Objective               
 |7.|Is the machine user friendly?| Yes it must be!| Objective
 |8.|Do you want your machine to display resistance of resistor after sorting?|Yes|Function
 |9.|Are you expecting machine to be any specifically colored?|Aesthetically good|Objective
-|10.|What must be the weight of the device?|3 to 4 kg|Constraint
-|11.|Do you want your machine to count and display number of different resistors sorted?|Yes it should|Function|
-|12.|what should be the minimum area in which machine should be placed?|80*50 sq.cm|Constraint|
+|10.|What must be the weight of the device?|around 3 kg|Constraint
+|11.|Do you want your machine to store resistors separately after sorting?| Yes it should|Function|
+|12.|what should be the minimum area in which machine should be placed?|60*50 sq.cm|Constraint|
 |13.|Do you want your machine to indicate process Completion?|Yes it should|Function
-|14.|What amount of resisters do you want to sort at a time?|20|Constraint
+|14.|What amount of resisters do you want to sort at a time?|6|Constraint
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements.
 
 |Sl.no| Observation and from Lit. Survey| Requirements|
 |-----|--------------------------------|-------------|
-|1.|Based on the weight of the bot.| The weight should be less than 5 kg to make it portable.
-|2.|Based on the cost of the bot.| Cost is around Rs.4500
-|3.|Based on the features of the bot.| There is a sensor which indicates process completion.
+|1.|Based on the weight of the bot.| The weight should be less than 3 kg to make it portable.
+|2.|Based on the cost of the bot.| Cost is around Rs.2700
+|3.|Based on the features of the bot.| There is a LED which indicates process completion and sorts continuously until it is turned off.
 |4.|Based on the life of bot.| It depends on durability of components.
 
 ### 1.1 Identify client’s objectives
@@ -88,34 +88,32 @@ _Problem definition version 1.1_
 
 ### 1.3 Identify constraints
 
-1. The cost must not exceed Rs.5000.
+1. The cost must not exceed Rs.3000.
 
-2. it should be able to be placed in 80*50 sq.cm.
+2. it should be able to be placed in 60*50 sq.cm.
 
-3. Weight must not exceed 5 kg.
+3. Weight must not exceed 3 kg.
 
 4. The device must sort at least 5 resistors in 1 minute.
 
-5. It must sort at least 20 resisters at a time continuously.
+5. It must sort at least 6 resisters at a time continuously.
 
 _Problem definition version 1.2_
 |---------------------------------|       
-| Design a resistor sorting machine whose cost must not exceed Rs.5000. It’s weight must not exceed 5 kg and  it should be able to be placed in 80*50 sq.cm area. It must sort at least five resistors in one minute. It must sort at least 20 resisters at a time continuously.|
+| Design a resistor sorting machine whose cost must not exceed Rs.3000. It’s weight must not exceed 3 kg and it should be able to be placed in 60*50 sq.cm area. It must sort at least five resistors in one minute. It must sort at least 6 resisters at a time continuously.|
 
 ### 1.3 Establish functions 
 1. It displays resistance of the resistor.
 
 2. It Sorts the resistors on their value of resistance.
 
-3. It will turn off automatically when not in use for more than ten minutes.
+3. It indicates the process completion.
 
-4. It indicates the process completion.
-
-5. It will count and display number of different resistors sorted.
+4. Stores the resistors in different cups based on their values of resistance separately.
 
 
 
 
 _Problem definition version 1.3_
 |-----------------------------------|
-|Design a resistor sorting machine which is compact, user friendly, attractive and automatic which can be easily carried from one place to another. It should be able to be placed in 80*50 sq.cm area.The device must weigh less than 5 kg, must cost less than Rs.5000.It should display the value of resistance of the different resistors. It should sort at least 5 resisters in one minute and it should sort at least 20 resisters at a time.The device must sort the resistors on their value of resistance.It should count and display number of different resistors sorted.It should turn off automatically when not in use for more than ten minutes. It should indicate the process completion.|
+|Design a resistor sorting machine which is compact, user friendly, attractive and automatic which can be easily carried from one place to another. It should be able to be placed in 60*50 sq.cm area.The device must weigh less than 3 kg, must cost less than Rs.3000.It should display the value of resistance of the different resistors. It should sort at least 5 resisters in one minute and it should sort at least 6 resisters at a time.The device must sort the resistors on their value of resistance. It should indicate the process completion.|
