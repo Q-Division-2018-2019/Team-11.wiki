@@ -8,3 +8,5 @@
 |5|M3(15mm) bolt|16|to attach cups to the base|
 |6|M3(60mm) bolt|4|to attach servo to the base|
 |7|M2(20mm) bolt|8|to attach servo cap to the base|
+### Subsystem photo
+![sprint 2](https://user-images.githubusercontent.com/46948794/57193703-d7847500-6f5b-11e9-9a9c-39071afdc791.jpg)
