@@ -1,4 +1,6 @@
 ## Dispensing unit
+### 3D model
+![stand](https://user-images.githubusercontent.com/46898482/57205766-75b91f00-6fde-11e9-9e4a-1048ea9bf123.png)
 ### Fabrication Plan:
 Simple box is made to store the resistors as a dispensing unit and is fixed on a stand of 10mm thick foam sheet with the help of L clamp. cylindrical shaped thermocol is cut down and V shaped cutting is done in that cylinder perpendicular to its circular surface, this cylinder is attached to the 360 degree rotating stepper motor. This stepper motor is fitted in the stand of 10mm thick foam sheet.
 ***
