@@ -1,4 +1,6 @@
 # Separating unit
+### 3D model
+![stand](https://user-images.githubusercontent.com/46898482/57205764-75b91f00-6fde-11e9-824d-2899d3b306ed.png)
 ### Fabrication Plan:
 |      Two wires are taken on the arms and connected to current sensor circuit to check current through fallen resistor on them.One arm is connected to servo,after sensing the current arduino sends signal to move servo attached arm thus resistor fall down.|
 ***
