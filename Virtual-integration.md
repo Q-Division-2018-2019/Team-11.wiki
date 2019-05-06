@@ -35,3 +35,225 @@
 |21|Bread Board|1 |for connections|
 |22|Voltage Divider IC 7805|1|for supplying 5V to servo and current sensor |
 |23|Male to Male Jumpers|15|connecting arduino and components|
+
+### Final program
+ 
+`#include<Servo.h>`
+
+`Servo s1,s2;`
+
+`int l,pos,sop;`
+
+`float v,cur;`
+
+`void setup() {`
+
+`Serial.begin(9600);`
+
+`s1.attach(5);`
+
+`s2.attach(7);`
+
+`pinMode(10,OUTPUT);`
+
+`pinMode(11,OUTPUT);`
+
+`pinMode(12,OUTPUT);`
+
+`pinMode(13,OUTPUT);`
+
+`s1.write(45);`
+
+`s2.write(0);`
+
+`}`
+
+`void loop() {`
+
+  `// put your main code here, to run repeatedly:`
+
+`int i,j=0,k=0,m=0,n=0;`
+
+`for(i=0;i<15;i++)`
+
+`{`
+
+`int l=analogRead(A0);`
+
+`float v=l*(5.0/1023.0);`
+
+`float cur=(v - 2.5)/0.185;`
+
+`if(cur>-0.3)`
+
+ `{`
+
+ `k=1;`
+
+ `}`
+
+ `else if(cur>-0.64)`
+
+ `{`
+
+ `j++;`
+
+ `}`
+
+ `else if(cur<-0.74)`
+
+ `{`
+
+  `m++; `
+
+ `}`
+
+`}`
+
+`if(j>6)`
+
+`{`
+
+  `cur=-0.7;`
+
+`}`
+
+`else if(m>3)`
+
+`{`
+
+  `cur=-1.5;`
+
+`}`
+
+`if(k==1)`
+
+`{`
+
+`digitalWrite(10,LOW);`
+
+`digitalWrite(11,LOW);`
+
+`digitalWrite(12,LOW);`
+
+`digitalWrite(13,HIGH);`
+
+`delay(5);`
+
+`digitalWrite(10,LOW);`
+
+`digitalWrite(11,LOW);`
+
+`digitalWrite(12,HIGH);`
+
+`digitalWrite(13,LOW);`
+
+`delay(5);`
+
+`digitalWrite(10,LOW);`
+
+`digitalWrite(11,HIGH);`
+
+`digitalWrite(12,LOW);`
+
+`digitalWrite(13,LOW);`
+
+`delay(5);`
+
+`digitalWrite(10,HIGH);`
+
+`digitalWrite(11,LOW);`
+
+`digitalWrite(12,LOW);`
+
+`digitalWrite(13,LOW);`
+
+`delay(5);`
+
+`}`
+
+`else if(cur < -1.4)`
+
+`{`
+
+  `Serial.println("3 ohm");`
+
+  `delay(1000);`
+
+  `for(pos=1;pos<=76;pos++)`
+
+  `{`
+
+  `s2.write(pos);`
+
+  `delay(10);`
+
+  `}`
+
+  `delay(2000);`
+
+  `s1.write(0);`
+
+  `delay(2000);`
+
+  `for(pos=76;pos>=0;pos--)`
+
+  `{`
+
+  `s2.write(pos);`
+
+
+  `delay(10);`
+
+  `}`
+
+  `delay(2000);`
+
+  `s1.write(45);`
+
+  `delay(2000);`
+
+`}`
+
+`else if(cur < -0.6)`
+
+`{`
+  `Serial.println("4.7 ohm");`
+
+  `delay(1000);`
+
+  `for(pos=1;pos<=161 ;pos++)`
+
+  `{`
+
+  `s2.write(pos);`
+
+  `delay(10);`
+
+  `}`
+
+  `delay(2000);`
+
+  `s1.write(0);`
+
+  `delay(2000);`
+
+  `for(pos=161;pos>=0;pos--)`
+
+  `{`
+
+  `s2.write(pos);`
+
+  `delay(10);`
+
+  `}`
+
+  `delay(2000);`
+
+  `s1.write(45);`
+
+  `delay(2000);`
+
+`}`
+
+`}`
