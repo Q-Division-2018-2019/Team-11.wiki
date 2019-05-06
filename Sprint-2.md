@@ -1,4 +1,6 @@
 ## Storing unit
+### 3D model
+![cups](https://user-images.githubusercontent.com/46898482/57205765-75b91f00-6fde-11e9-9d75-6a762bd6e19b.png)
 ### Fabrication Plan:
 PVC pipes are used as cups which are fitted on the round foam sheet to store the resistor after sorting.Round foam sheet(base for storage unit after sorting resistors) is attached to the 180 degree rotating servo motor which in turn attached to the base of the whole system withe help of the nut and bolts.
 ***
